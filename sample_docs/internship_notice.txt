@@ -1,0 +1,7 @@
+Apex Software Labs — Engineering Internship Program
+Work Mode: Remote
+Monthly Stipend: ₹20,000 per month
+Eligibility: B.Tech CS & AIML (2027 batch). No prior internship required.
+Application Deadline: 24 December 2026 via the placement cell form.
+Core Skills: Python (functions, lists, dictionaries), REST APIs & JSON parsing, checking LLM answers against source documents, unit testing, and clear technical communication.
+Bonus Skills: Git, SQL, pandas, LLM APIs, and PDF text extraction.
